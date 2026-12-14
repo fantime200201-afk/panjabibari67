@@ -1,0 +1,6 @@
+{
+  "name": "PanjabiBari — Men's Panjabi & Eid Collection",
+  "description": "PanjabiBari — Bangladesh's premium and affordable men's panjabi e-commerce store featuring Eid collections, best sellers, and nationwide delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
